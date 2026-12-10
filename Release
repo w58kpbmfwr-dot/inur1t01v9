@@ -1,24 +1,24 @@
 Architectures: iphoneos-arm iphoneos-arm64 iphoneos-arm64e
 Codename: ios
 Components: main
-Date: Thu, 10 Dec 2026 10:34:58 +0000
-Description: 墨轩插件源 · 仅适配 iOS 15 RootHide
-Label:                墨轩插件源
-Origin:                墨轩插件源
+Date: Thu, 10 Dec 2026 10:38:37 +0000
+Description: Mx Repo · 仅适配 iOS 15 RootHide
+Label:                Mx Repo
+Origin:                Mx Repo
 Suite: stable
 MD5Sum:
  3c21a6c5e0a1a8a0bbcaa3edadb52de3            28904 Packages
  20377f61feae23383cc96e08ee2035fb             9377 Packages.bz2
- 453eb28b95430122042f134ee3822474            10498 Packages.gz
+ 292264ad07f15b5f3055ab04a76072e8            10498 Packages.gz
 SHA1:
  39aa0d99eb717ac1a0755c6366d02ce1213ad1a7            28904 Packages
  d4531abfd58d1bc4845e7f41808fe6e33a249cf0             9377 Packages.bz2
- da5f4391ac7cbb2fa39dfc101f784f03e7f341d2            10498 Packages.gz
+ 691472eacf8de390b78372f83e9b29ff1f6905a6            10498 Packages.gz
 SHA256:
  9247c812091d2ae8d505fe73b93532a44e0d505ad06f1f2b7d80749a21023d72            28904 Packages
  98550274490d67a39d2e6026002e360eb0f19d2a327d91c53e84017b39530865             9377 Packages.bz2
- c6a110c24aa5479dd30792b2fc77ab8276de2d04ba1540d853cfe3fb6462f3be            10498 Packages.gz
+ c91baa3f4fbb7b60b81e0f4530c40fe3aa46f3dc8a7310e3bdba864f454e98ff            10498 Packages.gz
 SHA512:
  6ed40bdc7eda11d6d488856d62c720b2918555ba9de4dbc0a3bd85b18a61a93e707bf5658fb5f1a0ed15ce752134ee5f550c552e511a5a478bed90fb1f2235d1            28904 Packages
  5997cb1432fd18dd9d3dcd93036dfb92bfcfcbcd5cdd5e5eacdf55156a191a73da6a58c4c1698fbb1bfb8165f3edfe1d07a0b8fd9e67d1c4a995473a5465a405             9377 Packages.bz2
- d1421cb869cfaf4ca5286ad2008dedff527f0fd6a805b5b6ebfa01d48d4e1ef370bb989aca616de8d7671f17e9f22dc04e0ef0d9563a529a005e0cb7817f463d            10498 Packages.gz
+ 21809a4dd680f60b89e8a17d37eb45abe3f9b70b06884757cdcf4b9c99b0d4e3c137129cd5b56a015261076d4df4e8097b42841fbbc094907180132b22345e9c            10498 Packages.gz
