@@ -1,0 +1,24 @@
+Architectures: iphoneos-arm iphoneos-arm64 iphoneos-arm64e
+Codename: ios
+Components: main
+Date: Wed, 09 Dec 2026 04:26:43 +0000
+Description: 墨轩插件源 · 仅适配 iOS 15 RootHide
+Label:                墨轩插件源
+Origin:                墨轩插件源
+Suite: stable
+MD5Sum:
+ d4f9efbcb3e93e68612a12a9103a586c            28877 Packages
+ f1224a1a3d91806c4e895dab17a7d0ae             9357 Packages.bz2
+ 3b76577cb44f415e514519489c10ad43            10485 Packages.gz
+SHA1:
+ a01d6e721ed6cca5966b94b83252a5836dd474d4            28877 Packages
+ e99fecdfea725ec87ae8115094bff8ca948d6609             9357 Packages.bz2
+ fb3490f579446ec3a1e17fa9dff962cc619d70cf            10485 Packages.gz
+SHA256:
+ d6fdb9723ef63ac3e09fd83b169c398b19baf0df7b9e88f3300b31a6f14993d8            28877 Packages
+ 15ddbe1223b171cd6c00ab9dbb9edc5954cfaf605a9e9791243b9042ab705044             9357 Packages.bz2
+ 5d06991536046276eb627fbc984ef59820e7e472828477e78380da679d6becc1            10485 Packages.gz
+SHA512:
+ d9797e1043c8800c0d2f78cace5bb2dd57c6fbc06a547326041d733b56688ddb79a1c2ccb4869da8928c316310b389983c891d26494d90de561ec33473a4e843            28877 Packages
+ bebce283ca8d9317f46a99b393f7c5a58b970b66d5026170c6d01992aa662deb9647d5528c7e051f369680e2d905736e9cf3f90a5f1f4b56caf164e0a6faff10             9357 Packages.bz2
+ 81b75a164d28dd56321b918e3a2efd3be87201c2365811487cb736de52261ff4f2e8e484e92e1f0071cdc6fc96fe0e0ff055165a7038ca4a640fe7e1877898c0            10485 Packages.gz
