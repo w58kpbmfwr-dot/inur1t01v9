@@ -94,7 +94,7 @@ jobs:
           bzip2 -9fk Packages
           rm -f Release
           # ponytail: Sileo has no priority field; remove this invisible prefix if its sorting changes.
-          repo_name="$(printf '\u200a%.0s' {1..15})墨轩插件源"
+          repo_name="$(printf '\u200a%.0s' {1..15})Mx Repo"
           apt-ftparchive \
             -o APT::FTPArchive::Release::Origin="$repo_name" \
             -o APT::FTPArchive::Release::Label="$repo_name" \
@@ -102,7 +102,7 @@ jobs:
             -o APT::FTPArchive::Release::Codename="ios" \
             -o APT::FTPArchive::Release::Architectures="iphoneos-arm iphoneos-arm64 iphoneos-arm64e" \
             -o APT::FTPArchive::Release::Components="main" \
-            -o APT::FTPArchive::Release::Description="墨轩插件源 · 仅适配 iOS 15 RootHide" \
+            -o APT::FTPArchive::Release::Description="Mx Repo · 仅适配 iOS 15 RootHide" \
             release . > Release.new
           mv Release.new Release
       - run: |
