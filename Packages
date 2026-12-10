@@ -412,16 +412,16 @@ Author: moxuan1121
 Name: 静默通知
 
 Package: com.moxuan.regionshot
-Version: 0.9.12-roothide
+Version: 0.9.14-roothide
 Architecture: iphoneos-arm64e
 Maintainer: moxuan
-Installed-Size: 1328
+Installed-Size: 1344
 Depends: mobilesubstrate, preferenceloader
-Filename: debs/com.moxuan.regionshot_0.9.12-roothide_iphoneos-arm64e.deb
-Size: 309612
-MD5sum: f22098b0082aac3768de7187e781cf75
-SHA1: 8a88c11ac012f7cb5c3de11e5ef21c0d7926b416
-SHA256: 0e8fc9c520bbb48b9efcc20f574737cd80b4582b8b7e4e59167651f525bdcf2e
+Filename: debs/com.moxuan.regionshot_0.9.14-roothide_iphoneos-arm64e.deb
+Size: 310324
+MD5sum: da5f641cebc828dc3c2f6ec26f12229a
+SHA1: cc4bb66f513525a8dc268790a4afd6c4a3b50f0d
+SHA256: b4a7e9010f1b1247671ff6043239006ff18decdad3d45457d386b1897fc0cceb
 Section: Tweaks
 Description: Lightweight floating region screenshots for iOS 15.6.
 Author: moxuan
