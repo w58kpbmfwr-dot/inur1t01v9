@@ -1,15 +1,15 @@
 Package: cn.moxuan.ccatop
-Version: 2.3.2
+Version: 2.3.3
 Architecture: iphoneos-arm64e
 Maintainer: SXX, Domo
-Installed-Size: 864
+Installed-Size: 880
 Conflicts: cn.zqbb.ccatop, ru.domo.cocoatop, ru.domo.cocoatop64, cn.zqbb.cocoatop64.inject.roothide, zp.cocoatop64.unject, zp.cocoatop64.unject.xina, zp.cocoatop64.inject
 Replaces: cn.zqbb.ccatop, ru.domo.cocoatop, ru.domo.cocoatop64, cn.zqbb.cocoatop64.inject.roothide, zp.cocoatop64.unject, zp.cocoatop64.unject.xina, zp.cocoatop64.inject
-Filename: debs/cn.moxuan.ccatop_2.3.2_iphoneos-arm64e.deb
-Size: 188918
-MD5sum: 97d051d71a1fdc0c40ebc31ca5164c57
-SHA1: d4ea8313ed1213f2b2f9de24ab93b471444b061f
-SHA256: 4867fd2492152eba0b7f7753892544c0ef47958cebee38f281af2215059b80cf
+Filename: debs/cn.moxuan.ccatop_2.3.3_iphoneos-arm64e.deb
+Size: 186026
+MD5sum: c213234eb2f96df6d02ff6898e84f5c5
+SHA1: d34669908e1aaf55d32082659db9bac3c9071d9a
+SHA256: a3388618d0a0056dffbd2bcb4d885d44d66e4b2ca8c035e19762326b20f28a79
 Section: Utilities
 Description: Process Viewer for iOS GUI, updated for iOS 13 by SXX.
 Author: Domo, SXX
@@ -36,16 +36,16 @@ Author: crctdd
 Name: DasX
 
 Package: com.dvntm.lsnoswipe
-Version: 0.0.3-1
+Version: 0.0.4-1
 Architecture: iphoneos-arm64e
 Maintainer: dvntm
 Installed-Size: 168
 Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 12.0), firmware (>= 15.0), firmware (<< 16.0)
-Filename: debs/com.dvntm.lsnoswipe_0.0.3-1_iphoneos-arm64e.deb
-Size: 4422
-MD5sum: 22c8104e5c0b2473d870aea28ebed837
-SHA1: 1b1652159ff8a9889668b907fc36aa2dc12345b6
-SHA256: 450280c0a25df767ee2ce7451794b31ed030830c0f81318de25a77cc66f15cb5
+Filename: debs/com.dvntm.lsnoswipe_0.0.4-1_iphoneos-arm64e.deb
+Size: 4794
+MD5sum: ac6442bd66006b8be36f82c29d1033ac
+SHA1: 101507b29911067c456fff624b0b29312ee4438f
+SHA256: 6c58cb083372e86ad03c8e97470994065038047fba15e613d3f8dbd5d77557c9
 Section: Tweaks
 Description: Disables swipe to open cam gesture on the lock screen (Today view swipe kept)
 Author: dvntm
@@ -119,34 +119,17 @@ Author: moxuan1121
 Name: Alook文件管理一键退出
 
 Package: com.moxuan.appdata
-Version: 2.0.46
+Version: 2.0.48
 Architecture: iphoneos-arm64e
 Maintainer: moxuan
 Depends: firmware (>= 15.0), firmware (<< 16.0), roothide, mobilesubstrate
 Conflicts: com.iosdump.appdata, com.netskao.appdatas, com.netskao.appdata, cn.zqbb.appdata, com.fouadraheb.appdata
 Replaces: com.iosdump.appdata
-Filename: debs/com.moxuan.appdata_2.0.46_iphoneos-arm64e.deb
-Size: 102078
-MD5sum: cc7ff349cabdb016d638e3e3b8277830
-SHA1: 4a764b8155558bc2c7c219a95b20ceb5d561690d
-SHA256: 77c0244a53fe2079bf7b3542c031aa6565c0271cf99919265c744c92b21557b6
-Section: Tweaks
-Description: 长按图标管理应用数据
-Author: Fouad Raheb
-Name: AppData
-
-Package: com.moxuan.appdata
-Version: 2.0.47
-Architecture: iphoneos-arm64e
-Maintainer: moxuan
-Depends: firmware (>= 15.0), firmware (<< 16.0), roothide, mobilesubstrate
-Conflicts: com.iosdump.appdata, com.netskao.appdatas, com.netskao.appdata, cn.zqbb.appdata, com.fouadraheb.appdata
-Replaces: com.iosdump.appdata
-Filename: debs/com.moxuan.appdata_2.0.47_iphoneos-arm64e.deb
-Size: 97210
-MD5sum: bbd73bdc0f635d50039618c02b21d165
-SHA1: d423db6434aa684a82a76c985d66f14c46fc3290
-SHA256: 67e3307701848cdf77afeba0eaf14270f3692c21ce2f93c53e1bd190880e109a
+Filename: debs/com.moxuan.appdata_2.0.48_iphoneos-arm64e.deb
+Size: 99306
+MD5sum: 9092fc1f79d550ab1352519b1aac5f58
+SHA1: 9f77b117b7d39e7de11b777f36a9c53d2da0968a
+SHA256: e8f865e83d45d5cd605e0ed4c66a078312e1685a2149fe6b6b7721ca235e373d
 Section: Tweaks
 Description: 长按图标管理应用数据
 Author: Fouad Raheb
@@ -201,38 +184,54 @@ Author: moxuan1121
 Name: 抖音极速版精简
 
 Package: com.moxuan.fontchange
-Version: 1.2.6
+Version: 1.2.7
 Architecture: iphoneos-arm64e
 Maintainer: moxuan1121
 Installed-Size: 2036
 Depends: firmware (>= 15.0), unzip
-Filename: debs/com.moxuan.fontchange_1.2.6_iphoneos-arm64e.deb
-Size: 1655188
-MD5sum: 693bcc849f2989af009c7b1d4fdd6308
-SHA1: 6c242f207e4244d73d7bf33ec80434d7430d98e6
-SHA256: 3dccb05f62c09049292c249adcef3799a8f1190961fd011856800b718cce5179
+Filename: debs/com.moxuan.fontchange_1.2.7_iphoneos-arm64e.deb
+Size: 1657016
+MD5sum: d2eefb5506c067cb4e5ea86c05800490
+SHA1: ea7b3ed0044a507d8c7be05055e0e8507b8b270e
+SHA256: 502dd2db3145f55fe56ef6d3ea5ed70e7075e772e297713c5f09e09139773cae
 Section: Utilities
 Description: Manages custom system and lock-screen fonts on supported iOS 15+ jailbreak environments, refreshes language caches, restores system fonts, and reboots userspace.
 Author: moxuan1121
 Name: FontChange
 
 Package: com.moxuan.icon110
-Version: 1.4.23~beta8
+Version: 1.4.24~beta2+iconglass30badge5perf2
 Architecture: iphoneos-arm64e
 Maintainer: moxuan1121
-Installed-Size: 212
+Installed-Size: 280
 Depends: firmware (>= 15.0), firmware (<< 16.0)
 Conflicts: com.wkk.iconshadow
 Replaces: com.wkk.iconshadow
-Filename: debs/com.moxuan.icon110_1.4.23~beta8_iphoneos-arm64e.deb
-Size: 22310
-MD5sum: 12907c4e9c81c83f4bc9e925fc3cae16
-SHA1: 5d495cbf446ddb8d4235e48055b8984e1658e150
-SHA256: ba950861215db51ca8ee547e621552f4a1fcc996bfa19d0259d5d57293ceb354
+Filename: debs/com.moxuan.icon110_1.4.24~beta2+iconglass30badge5perf2_iphoneos-arm64e.deb
+Size: 41868
+MD5sum: ca73bc8eeb33ff61939f31d366bf34c9
+SHA1: e9568ce30002f7a3cc11ecd825e8b8d1a51c6d0f
+SHA256: 6b47ad83842db195804df3af80268ae2bd299c8c478f98f378008d3828bd20ac
 Section: Tweaks
-Description: 110% icons with stable integrated icon shadows, smooth transitions, hidden labels and page dots, plus transparent Dock and folder backgrounds.
+Description: 110% icons with stable integrated icon shadows, smooth transitions, hidden labels and page dots, plus glass Dock and folder backgrounds.
 Author: moxuan1121
 Name: Icon 110%
+
+Package: com.moxuan.idleprobe
+Version: 0.2.1
+Architecture: iphoneos-arm64e
+Maintainer: moxuan1121
+Installed-Size: 172
+Depends: firmware (>= 15.0), mobilesubstrate, firmware (<< 16.0)
+Filename: debs/com.moxuan.idleprobe_0.2.1_iphoneos-arm64e.deb
+Size: 12682
+MD5sum: 082cf2e45e5637c73ab3105729a26660
+SHA1: b3f841fac184ee760de86c1fc9d53d29804f27a8
+SHA256: f321199209c6d6d81b1dd6d3e06b2125c9a57cc8b0ec18248e03169e18fa9a86
+Section: Tweaks
+Description: 诊断用：记录自动锁定/锁屏不熄屏的原因到 /var/mobile/IdleProbe.log，查完请卸载。
+Author: moxuan1121
+Name: 熄屏诊断
 
 Package: com.moxuan.insulationauto
 Version: 1.4.8
@@ -325,18 +324,18 @@ Author: Hiraku, moxuan1121
 Name: Keyboard Accio 15 Minimal
 
 Package: com.moxuan.keyboardx
-Version: 0.15.0-fixed
+Version: 0.15.2-fixed
 Architecture: iphoneos-arm64e
 Maintainer: you
 Installed-Size: 92
 Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 16.0)
 Conflicts: cn.example.kbedittoolbar (<= 0.8.7-fixed)
 Replaces: cn.example.kbedittoolbar (<= 0.8.7-fixed)
-Filename: debs/com.moxuan.keyboardx_0.15.0-fixed_iphoneos-arm64e.deb
-Size: 13828
-MD5sum: 0fbd760bd578a5d8ccea9a5ce7e47225
-SHA1: 4e08ce3a26e9fe5837d6c9a6daf09dd41d4a6368
-SHA256: 4311e101fc0ba81cf9f1c6bf1adbbde5893435efc8a997ef9fa28c38ce0d39f4
+Filename: debs/com.moxuan.keyboardx_0.15.2-fixed_iphoneos-arm64e.deb
+Size: 14782
+MD5sum: 21104c745c3ce2b4b8de228248b46629
+SHA1: b7abd40ab5e10125be78b96e22b9eb2c137c8dc1
+SHA256: 5bf2b698cd23e291c8a62359f16767b872eacb6d7bd480447700049d130fb4f9
 Section: Tweaks
 Description: Fixed RootHide build using the exact user-supplied KBET profile; no settings bundle or runtime preference access.
 Author: you
@@ -412,16 +411,16 @@ Author: moxuan1121
 Name: 静默通知
 
 Package: com.moxuan.regionshot
-Version: 0.9.14-roothide
+Version: 0.9.16-roothide
 Architecture: iphoneos-arm64e
 Maintainer: moxuan
-Installed-Size: 1344
+Installed-Size: 1364
 Depends: mobilesubstrate, preferenceloader
-Filename: debs/com.moxuan.regionshot_0.9.14-roothide_iphoneos-arm64e.deb
-Size: 310324
-MD5sum: da5f641cebc828dc3c2f6ec26f12229a
-SHA1: cc4bb66f513525a8dc268790a4afd6c4a3b50f0d
-SHA256: b4a7e9010f1b1247671ff6043239006ff18decdad3d45457d386b1897fc0cceb
+Filename: debs/com.moxuan.regionshot_0.9.16-roothide_iphoneos-arm64e.deb
+Size: 315734
+MD5sum: f85dccc0e7242f3d1fb440c5ff5fcbcf
+SHA1: b960cd380a6b6cdecfbffc7f374d8589df7a3aef
+SHA256: 1f62fd121b661c2fc5b842e1cf91cdc1e6c36257d9eb1f8a4596af42cfce06d9
 Section: Tweaks
 Description: Lightweight floating region screenshots for iOS 15.6.
 Author: moxuan
@@ -430,16 +429,16 @@ Icon: https://w58kpbmfwr-dot.github.io/inur1t01v9/depictions/regionshot/icon.png
 SileoDepiction: https://w58kpbmfwr-dot.github.io/inur1t01v9/depictions/regionshot/depiction.json
 
 Package: com.moxuan.returntosend
-Version: 0.1.0
+Version: 0.1.1
 Architecture: iphoneos-arm64e
 Maintainer: moxuan1121
 Installed-Size: 168
 Depends: firmware (>= 15.0), mobilesubstrate, firmware (<< 16.0)
-Filename: debs/com.moxuan.returntosend_0.1.0_iphoneos-arm64e.deb
-Size: 4044
-MD5sum: c780498e724a3cadb3901f1134058ee3
-SHA1: 184ef44fdaa4d04324d521ed8bf3ba204d9af7a1
-SHA256: a1cb3cb4a23677971a03df876390d530ba2a1c3211a710db03450ea0c879819c
+Filename: debs/com.moxuan.returntosend_0.1.1_iphoneos-arm64e.deb
+Size: 4002
+MD5sum: 21355267e92d4f624024853d0efdf0e9
+SHA1: d38cb341d25fa5eb8cc76f5cadeb8ceb0bfe855c
+SHA256: a9b39e9829bef68ae8382b5f08b4e3650f9448ce937b9bea531a86cae01650b0
 Section: Tweaks
 Description: 信息（iMessage/短信）输入框里按键盘回车键直接发送，不再换行；键盘回车键显示为“发送”。拼音组字时回车照常上屏，粘贴多行文字不受影响。通知里快速回复同样生效。无设置，安装即生效。
 Author: moxuan1121
@@ -462,18 +461,18 @@ Author: moxuan1121
 Name: 扫码直开Safari
 
 Package: com.moxuan.sileo
-Version: 2.5.1-15.26
+Version: 2.5.1-15.27
 Architecture: iphoneos-arm64e
 Maintainer: Amy While <me@anamy.gay>
 Depends: firmware (>= 11.0), firmware(>=12.2) | org.swift.libswift (>=5.0), coreutils (>= 8.30-1), dpkg (>= 1.19.4-1), apt (>= 1.8.2), libzstd1, firmware (>= 15.0), firmware (<< 16.0)
 Conflicts: org.coolstar.sileo, org.mlgm.sileo
 Replaces: org.coolstar.sileo, org.mlgm.sileo
-Provides: org.coolstar.sileo (= 2.5.1-15.26)
-Filename: debs/com.moxuan.sileo_2.5.1-15.26_iphoneos-arm64e.deb
-Size: 3206876
-MD5sum: 29d33967874118b92e84aea27b7aa0be
-SHA1: 3ea44669b15989f59a8ddadc038f2f150530cefe
-SHA256: 8cc04c17560d2a0302cad683c51be4b21f82e9d919edcb21d9d390ab29758062
+Provides: org.coolstar.sileo (= 2.5.1-15.27)
+Filename: debs/com.moxuan.sileo_2.5.1-15.27_iphoneos-arm64e.deb
+Size: 3206568
+MD5sum: 2f9dbad30d9c5d773cfd4d69f22b9890
+SHA1: 68665836b5d52989a3280b667607a4fa0878cec6
+SHA256: 2ba25b5cb1c73c5258e3bd0a89fef9c188b589e011dc1aca4cf8c6877efad054
 Section: Packaging
 Description: A modern APT package manager frontend
 Author: Amy While <me@anamy.gay>
@@ -550,18 +549,18 @@ Author: moxuan1121
 Name: clipboard
 
 Package: com.moxuan1121.jpcallerid
-Version: 0.9.19
+Version: 0.9.20
 Architecture: iphoneos-arm64e
 Maintainer: moxuan1121
 Installed-Size: 392
 Depends: firmware (>= 15.0), firmware (<< 16.0), mobilesubstrate, preferenceloader
 Conflicts: com.moxuan1121.nocallkitjump
 Replaces: com.moxuan1121.nocallkitjump
-Filename: debs/com.moxuan1121.jpcallerid_0.9.19_iphoneos-arm64e.deb
-Size: 79246
-MD5sum: bc8aa03519742573b376d5a3a80acc83
-SHA1: dfbb1118b718412b64061bc97a38b0c9836f2dd3
-SHA256: 9ee579bb6b3aad3a15ffa878337f7fc6341afd95598320f5382b28cf2228750c
+Filename: debs/com.moxuan1121.jpcallerid_0.9.20_iphoneos-arm64e.deb
+Size: 79192
+MD5sum: 65b1274ef8834903951c2de7890028dd
+SHA1: a2e916a152d60343734227009ec82354030a3e00
+SHA256: 93f468251a8a3576abac4c12c0781a4dea3b9e8508409c8a3bc02fbe464bd6b1
 Section: Tweaks
 Description: 日本号码来电显示店名：陌生号码来电时，在来电界面和通话记录的号码下方显示查到的事业者名或骚扰提示（telnavi / Google 地图 / ivry / LUFT TEL / jpnumber）；通话记录「陌生号码」分栏；可按国家区号拦截海外来电、拦截未显示号码；接听网络电话后不跳转 App（已合并 NoCallKitJump）；通话录音（含 CallKit 网络电话），挂断时询问是否保存。
 Author: moxuan1121
@@ -638,17 +637,35 @@ Icon: https://invalidunit.github.io/sileodepiction/default/image_terminal.png
 Name: mount_bindfs
 Sileodepiction: https://invalidunit.github.io/sileodepiction/com.nan.bindfs/js.json
 
+Package: com.roothide.manager
+Version: 1.4.1+mx4
+Architecture: iphoneos-arm64e
+Maintainer: roothide
+Installed-Size: 952
+Depends: firmware (>= 15.0), firmware (<< 16.0)
+Filename: debs/com.roothide.manager_1.4.1+mx4_iphoneos-arm64e.deb
+Size: 740128
+MD5sum: 92a9fb1a639941fc4e0d4a91e4b78b26
+SHA1: 77ff96e41e69ba9c286f8f3bec41791d9be1f9d0
+SHA256: 2155ec4ce0a22bd8e609a28f87164a9a22e1c46869136ff477611dd992e6f1bc
+Section: System
+Description: Configuare RootHide's Features
+Author: roothide
+Depiction: https://github.com/roothide/RootHideManagerApp
+Name: RootHide Manager
+Support: https://github.com/roothide/RootHideManagerApp
+
 Package: com.t4mag0.safarimodernizer
-Version: 1.0.1-6
+Version: 1.0.1-7
 Architecture: iphoneos-arm64e
 Maintainer: T4MAG0
-Installed-Size: 800
+Installed-Size: 804
 Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 16.0)
-Filename: debs/com.t4mag0.safarimodernizer_1.0.1-6_iphoneos-arm64e.deb
-Size: 192922
-MD5sum: d9a15e29d0c34b5d06d39be22c2ddc05
-SHA1: 202ba1c110c4d22ca71ab8473274e84fd1883af7
-SHA256: cc2769edc3226bad6d587171d8fcaa57bf7f16681d87ece20fa92654e6e4e686
+Filename: debs/com.t4mag0.safarimodernizer_1.0.1-7_iphoneos-arm64e.deb
+Size: 195042
+MD5sum: 8ece78ed3854571863ce284f790e3825
+SHA1: ab50c3abb4faa22cb5b02a98c6f4191724949b56
+SHA256: e95d3b6d91fa037f20b4106ef0533881ba656d37ab1a0ba315305844f7513002
 Section: Tweaks
 Description: Makes newer websites work and look modern in Safari on iOS 15. Adds modern JavaScript and web features, rewrites modern CSS, works around Safari 15 security-policy bugs, runs sites that need import maps, and identifies as Safari 18.6 so sites send their modern pages. Hold two fingers on a page for 2 seconds (or add #smdebug to the address) to open the log and per-site settings.
 Author: T4MAG0
