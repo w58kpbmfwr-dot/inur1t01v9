@@ -184,16 +184,16 @@ Author: moxuan1121
 Name: 抖音极速版精简
 
 Package: com.moxuan.fontchange
-Version: 1.2.7
+Version: 1.2.11
 Architecture: iphoneos-arm64e
 Maintainer: moxuan1121
-Installed-Size: 2036
+Installed-Size: 2052
 Depends: firmware (>= 15.0), unzip
-Filename: debs/com.moxuan.fontchange_1.2.7_iphoneos-arm64e.deb
-Size: 1657016
-MD5sum: d2eefb5506c067cb4e5ea86c05800490
-SHA1: ea7b3ed0044a507d8c7be05055e0e8507b8b270e
-SHA256: 502dd2db3145f55fe56ef6d3ea5ed70e7075e772e297713c5f09e09139773cae
+Filename: debs/com.moxuan.fontchange_1.2.11_iphoneos-arm64e.deb
+Size: 1658498
+MD5sum: 0483e7170526806ed824b75f73bc71df
+SHA1: 4aaa5634b2e2fe555fe35f5a690fabd18add7248
+SHA256: 291979155a2d42704b2be2cf3717c8fdbcfe5b6500b5308d146ccbb00c4abdd8
 Section: Utilities
 Description: Manages custom system and lock-screen fonts on supported iOS 15+ jailbreak environments, refreshes language caches, restores system fonts, and reboots userspace.
 Author: moxuan1121
