@@ -152,16 +152,16 @@ Author: moxuan1121
 Name: 电池27
 
 Package: com.moxuan.bigfolder
-Version: 0.3.23+icon110
+Version: 0.3.23
 Architecture: iphoneos-arm64e
 Maintainer: moxuan
 Installed-Size: 240
 Depends: firmware (>= 15.0), mobilesubstrate, firmware (<< 16.0)
-Filename: debs/com.moxuan.bigfolder_0.3.23+icon110_iphoneos-arm64e.deb
-Size: 30244
-MD5sum: 2e36857520cd738fc0f45aff6f3bbcea
-SHA1: 558b4774672b5843da15a4156ff7d18af387e617
-SHA256: b894c94dcd1593d349a1b3a67cef5fa4fd9719b5d2a32532c581bc7318f88e9e
+Filename: debs/com.moxuan.bigfolder_0.3.23_iphoneos-arm64e.deb
+Size: 30212
+MD5sum: 5764c18af1043dbbf4e3edcefabe2025
+SHA1: 328da4249322efcbb1b9c7450aa420ee4a83cef0
+SHA256: 7951c220189d0f8935188fadd25e6f902113cd81d71aa37c6d0ac1bc239b21eb
 Section: Tweaks
 Description: 仿安卓大文件夹：主屏幕文件夹可以设成 2×2、4×2、4×4 大小（长按文件夹选择），大文件夹里直接显示应用图标，点图标直接打开应用（只有按到的图标变暗），左右滑动翻页；要打开整个文件夹用长按菜单里的“打开文件夹”。
 Author: moxuan
