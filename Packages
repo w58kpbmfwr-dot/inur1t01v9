@@ -1,15 +1,15 @@
 Package: cn.moxuan.ccatop
-Version: 2.3.3
+Version: 2.4.2
 Architecture: iphoneos-arm64e
 Maintainer: SXX, Domo
 Installed-Size: 880
 Conflicts: cn.zqbb.ccatop, ru.domo.cocoatop, ru.domo.cocoatop64, cn.zqbb.cocoatop64.inject.roothide, zp.cocoatop64.unject, zp.cocoatop64.unject.xina, zp.cocoatop64.inject
 Replaces: cn.zqbb.ccatop, ru.domo.cocoatop, ru.domo.cocoatop64, cn.zqbb.cocoatop64.inject.roothide, zp.cocoatop64.unject, zp.cocoatop64.unject.xina, zp.cocoatop64.inject
-Filename: debs/cn.moxuan.ccatop_2.3.3_iphoneos-arm64e.deb
-Size: 186026
-MD5sum: c213234eb2f96df6d02ff6898e84f5c5
-SHA1: d34669908e1aaf55d32082659db9bac3c9071d9a
-SHA256: a3388618d0a0056dffbd2bcb4d885d44d66e4b2ca8c035e19762326b20f28a79
+Filename: debs/cn.moxuan.ccatop_2.4.2_iphoneos-arm64e.deb
+Size: 190620
+MD5sum: b54b9a475a39f6e24a893e9e7998334e
+SHA1: 9ff592fc29fdd21f1340b02b74318c9623480e1a
+SHA256: cdb0d4ad6518015f9e49e8bdd2ec1a162051a7f9238f9eaf9ca0123e7d88fa4a
 Section: Utilities
 Description: Process Viewer for iOS GUI, updated for iOS 13 by SXX.
 Author: Domo, SXX
